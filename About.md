@@ -1,11 +1,13 @@
-# About the Kadena Pact Community Foundation
+# About the Pact Community Organization
 
-> Mission: Make it easy and safe for businesses to start building on Kadena.
+> NOTE: Canonical documentation and learning materials are centralized in the Pact-5 repository: https://github.com/kda-community/pact-5
 >
-> Vision: A Kadena environment where businesses start strong, using proven Pact contracts that are safe, reliable, and ready to deploy.
+> Mission: Make it easy and safe for businesses to start building with Pact.
+>
+> Vision: A trusted Pact ecosystem where businesses can confidently start using audited, reliable open source Pact contracts.
 
 ## Who We Are
-The Kadena Pact Community Foundation is a **community-led, open-source initiative** focused on supporting businesses and developers building on the Kadena blockchain.  
+The Pact Community Organization is a **community-led, open-source initiative** focused on supporting businesses and developers building with Pact.
 We aim to make it **easy, safe, and efficient** to start using Pact smart contracts by providing guidance, documentation, and curated resources.
 
 ## What We Do
@@ -28,4 +30,4 @@ We aim to make it **easy, safe, and efficient** to start using Pact smart contra
 
 ---
 
-*We are building a foundation where everyone can confidently launch on Kadena.*
+*We are building a foundation where everyone can confidently launch using Pact.*
