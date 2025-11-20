@@ -1,21 +1,21 @@
 # Welcome to the Kadena Pact Community Foundation
 
 ## Mission
-**To make it easy and safe for businesses to start building on Kadena.**
+**Make it easy and safe for businesses to start building with Pact.**
 
 ## Vision
-**A Kadena environment where businesses start strong, using proven Pact contracts that are safe, reliable, and ready to deploy.**
+**A trusted Pact ecosystem where businesses can confidently start using audited, reliable open source Pact contracts.**
 
 ---
 
 ## About Us
-The Kadena Pact Community Foundation is an open, community-driven initiative that empowers businesses and developers to start building on the Kadena blockchain safely and efficiently.  
+The Pact Community Organization is an open, community-driven initiative that empowers businesses and developers to start building with Pact safely and efficiently.  
 We provide guidance, documentation, and resources to remove friction, reduce risks, and accelerate adoption of Pact smart contracts.
 
 ---
 
 ## Why Contribute?
-- **Help the Ecosystem Grow:** Your contributions directly enable businesses to adopt Kadena faster.  
+- **Help the Ecosystem Grow:** Your contributions directly enable businesses to adopt Pact faster.  
 - **Improve Security and Quality:** Participate in community audits and standards development.  
 - **Gain Recognition:** Become a trusted contributor in a transparent, open-source environment.  
 - **Learn and Collaborate:** Work with experts and peers in blockchain and smart contract development.
@@ -25,8 +25,8 @@ We provide guidance, documentation, and resources to remove friction, reduce ris
 ## Get Started
 1. Explore our [About](About) page to learn more about the foundation.  
 2. Read our [Contribute](Contribute) page to understand how to participate.  
-3. Join discussions via [GitHub Discussions](https://github.com/Kadena-Pact-Community-Foundation/foundation/discussions).  
-4. Check out our [Pages site](https://Kadena-Pact-Community-Foundation.github.io/foundation) for a public view of the foundation.
+3. Join discussions via [GitHub Discussions](https://github.com/Pact-Community-Organization/foundation/discussions).  
+4. Check out our [Pages site](https://github.com/Pact-Community-Organization/foundation) for a public view of the foundation.
 
 ---
 
