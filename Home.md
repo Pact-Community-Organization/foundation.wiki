@@ -1,4 +1,4 @@
-# Welcome to the Kadena Pact Community Foundation
+# Welcome to the Pact Community Organization
 
 ## Mission
 **Make it easy and safe for businesses to start building with Pact.**
@@ -38,4 +38,4 @@ We provide guidance, documentation, and resources to remove friction, reduce ris
 
 ---
 
-*We are building a safe, open, and thriving ecosystem for everyone building on Kadena.*
+*We are building a safe, open, and thriving ecosystem for everyone building with Pact.*
