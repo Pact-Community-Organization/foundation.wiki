@@ -6,6 +6,8 @@ We coordinate openly through GitHub.
 - Issues (bugs, requests, tasks): https://github.com/Pact-Community-Organization/foundation/issues
 - Pages (public site): https://Pact-Community-Organization.github.io/foundation
 - Wiki (documentation): https://github.com/Pact-Community-Organization/foundation/wiki
+- Twitter (announcements and updates): https://twitter.com/PactCommOrg
+- Telegram (community chat): https://t.me/PactCommunityOrg
 
 For sensitive matters related to moderation or conduct, please open a private thread with a maintainer via GitHub.
 
