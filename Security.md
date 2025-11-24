@@ -1,4 +1,4 @@
 # Security
 
-See the canonical `SECURITY.md` in the foundation repository: https://github.com/Pact-Community-Organization/foundation/blob/main/SECURITY.md
+See the canonical `SECURITY.md` in the foundation repository: https://github.com/Pact-Community-Organization/foundation/blob/main/policies/SECURITY.md
 

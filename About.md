@@ -21,11 +21,11 @@ We aim to make it **easy, safe, and efficient** to start using Pact smart contra
 - **Practical and Reusable:** Our resources are designed to be immediately useful for businesses.
 
 ## Quick Links
-- [Home](Home)  
-- [Contribute](Contribute)  
-- [Roadmap](Roadmap)  
-- [Contact / Community](Contact)  
+- [Home](Home.md)  
+- [Contribute](Contribute.md)  
+- [Roadmap](Roadmap.md)  
+- [Contact / Community](Contact.md)  
 
 ---
 
-*We are building a foundation where everyone can confidently launch on Kadena.*
+*We are building a foundation where everyone can confidently launch smart contracts.*

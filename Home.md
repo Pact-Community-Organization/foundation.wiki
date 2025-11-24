@@ -26,7 +26,7 @@ We provide guidance, documentation, and resources to remove friction, reduce ris
 1. Explore our [About](About) page to learn more about the foundation.  
 2. Read our [Contribute](Contribute) page to understand how to participate.  
 3. Join discussions via [GitHub Discussions](https://github.com/Pact-Community-Organization/foundation/discussions).  
-4. Check out our [Pages site](https://github.com/Pact-Community-Organization/foundation) for a public view of the foundation.
+4. Check out our [Pages site](https://www.pact-community.org/) for a public view of the foundation.
 
 ---
 

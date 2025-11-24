@@ -29,7 +29,7 @@ We provide a community where people feel comfortable asking questions, contribut
 
 ### **Mission Alignment**
 Contributions should support the Foundation’s goal:
-> *To make it easy and safe for businesses to start building on Kadena.*
+> *To make it easy and safe for businesses to start building with Pact.*
 
 ---
 
